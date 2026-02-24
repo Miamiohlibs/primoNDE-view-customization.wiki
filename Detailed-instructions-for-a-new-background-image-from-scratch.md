@@ -17,7 +17,7 @@
 - Compress the entire view folder
     1. If you're on Windows, use 7-Zip
     2. If you're on a Mac, you'll likely need to compress it with a command line prompt. Substitute your view code in for mine here...
-    3. **zip -r 01OHIOLINK_MU-MU_NDE26.zip 01OHIOLINK_MU-MU_NDE26 -x "*.DS_Store"**
+    3. `zip -r 01OHIOLINK_MU-MU_NDE26.zip 01OHIOLINK_MU-MU_NDE26 -x "*.DS_Store"`
     4. This command is needed to delete the hidden .DS_Store files Mac automatically includes in all folders.
     5. If these files are not deleted before zip compression, Primo will be unable to process the customizataion package and the upload will fail.
 - Upload the resulting zip file and you'll ideally see a prompt that it was successfully uploaded.
