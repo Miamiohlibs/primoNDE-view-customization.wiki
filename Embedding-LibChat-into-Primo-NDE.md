@@ -2,11 +2,15 @@ The normal embed code for LibChat unfortunately won't work. Instead we need to i
  
 Starting point is the embed code for your preferred chat queue 
 
-`<script src="https://libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d" async></script>`
+```
+<script src="https://libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d" async></script>
+```
 
 Extract just this part of the URL...
 
-`libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d`
+```
+libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d
+```
 
 We take the URL and insert it into this JS the custom.js file
 
