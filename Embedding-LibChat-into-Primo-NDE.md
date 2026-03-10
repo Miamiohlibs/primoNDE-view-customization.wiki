@@ -12,7 +12,8 @@ We take the URL and insert it into this JS the custom.js file
 
 Here's the file path: **Primo View folder > assets > js > custom.js**
 
-`(function () {
+```
+(function () {
   ('use strict');
   ('use strict');
 
@@ -28,4 +29,5 @@ Here's the file path: **Primo View folder > assets > js > custom.js**
     s.parentNode.insertBefore(lc, s);
   })();
   // End the chat button 
-})();`
+})();
+```
