@@ -33,3 +33,4 @@ Here's the file path: **Primo View folder > assets > js > custom.js**
 })();
 
 ```
+
