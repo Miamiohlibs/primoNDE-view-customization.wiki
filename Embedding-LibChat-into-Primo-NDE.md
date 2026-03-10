@@ -13,6 +13,7 @@ We take the URL and insert it into this JS the custom.js file
 Here's the file path: **Primo View folder > assets > js > custom.js**
 
 ```
+
 (function () {
   ('use strict');
   ('use strict');
@@ -30,4 +31,5 @@ Here's the file path: **Primo View folder > assets > js > custom.js**
   })();
   // End the chat button 
 })();
+
 ```
