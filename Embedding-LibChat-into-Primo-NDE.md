@@ -1,12 +1,12 @@
-The normal embed code for LibChat unfortunately won't work. Instead we need to include a script in the custom.js file that is part of the Customization package.
+The normal embed code for LibChat unfortunately won't work in Primo. Instead we need to include the libchat URL into a script in the custom.js file, which is part of the Customization package.
  
-Starting point is the embed code for your preferred chat queue 
+Your starting point is the embed code for your preferred LibChat queue... 
 
 ```
 <script src="https://libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d" async></script>
 ```
 
-Extract just this part of the URL...
+Extract just the server and hash part of the URL, such as...
 
 ```
 libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d
@@ -29,7 +29,7 @@ Here's the file path: **Primo View folder > assets > js > custom.js**
     lc.async = 'true';
     lc.src =
       ('https:' == document.location.protocol ? 'https://' : 'http://') +
-      'libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d';
+      'libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11eb67b362a45685ae5b79b41005310d'; // URL here!
     var s = document.getElementsByTagName('script')[0];
     s.parentNode.insertBefore(lc, s);
   })();
