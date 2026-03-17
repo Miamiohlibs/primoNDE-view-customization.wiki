@@ -1,8 +1,9 @@
 Welcome to the primoNDE-view-customization wiki!
 
-Initial Notes:
-    - [Link to Miami University Libraries' current Primo homepage](https://ohiolink-mu.primo.exlibrisgroup.com/nde/home?vid=01OHIOLINK_MU:MU_NDE26&lang=en)
-    - All these customizations are in your customization folder. The customization folder name needs to match your view name. Our current view and folder name at Miami is 01OHIOLINK_MU-MU_NDE26. Substitute your own view name for **[yourview]** token in the file paths below...
+**Initial Notes:**
+
+- [Link to Miami University Libraries' current Primo homepage](https://ohiolink-mu.primo.exlibrisgroup.com/nde/home?vid=01OHIOLINK_MU:MU_NDE26&lang=en)
+- All these customizations are in your customization folder. The customization folder name needs to match your view name. Our current view and folder name at Miami is 01OHIOLINK_MU-MU_NDE26. Substitute your own view name for **[yourview]** token in the file paths below...
 
 ## View Design
 
