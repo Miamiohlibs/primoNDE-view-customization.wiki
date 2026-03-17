@@ -18,3 +18,5 @@ Finally, the image URL in the code below needs to be localized to your custom vi
 </header>
 
 ```
+
+[ExLibris Documention on adding custom headers](https://developers.exlibrisgroup.com/blog/how-to-use-the-primo-ve-nde-customization-package-to-add-headers-and-footers/)
