@@ -4,7 +4,9 @@ On our footer.html file, I have lots of local customizations. However, I've kept
 
 In the code below, you'll note that I've added styles local to each element. This allows this file to act as a component with all the needed code localized to this one file. Otherwise, I'd also need to edit the custom.css file to make any changes to the header.
 
-Some images in Primo have to have specific names and locations because they are built into the Primo templates. Because this is our own code, the image and location can be customized to our needs. I've kept the image with other images in the **assets > images** folder for convenience.
+In Primo, [some images have to have specific names and locations](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Custom-Images:-Locations-and-Tips) because they are built into the discovery layer templates. Because this is our own code, the image name and location can be customized to our needs. I've kept the image with other images in the **assets > images** folder for convenience.
+
+Finally, the image URL in the code below needs to be localized to your custom view — "custom/**YOUR_VIEW**/assets/images/library-header-logo.png"
 
 ```
 <header>
