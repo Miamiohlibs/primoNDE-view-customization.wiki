@@ -16,7 +16,8 @@ libanswers.lib.miamioh.edu/load_chat.php?hash=b81f60084589f2d6a37b0cf4420a7a9d11
 
 Here's the file's path: **Primo View folder > assets > js > custom.js**
 
-(tip: scroll right in this code block to see comment on where to add the url/hash)
+tip: copy/paste this code block into your code editor to see the //comment on where to add you url/hash...
+
 ```
 (function () {
   ('use strict');
