@@ -15,9 +15,9 @@ Welcome to the primoNDE-view-customization wiki!
 ## Additional Primo customizations
 - [Embedding LibChat into Primo NDE](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Embedding-LibChat-into-Primo-NDE)
 
-## Additional View settings
+## Additional View settings (Work in Progress)
 
-This is an overview of Miami's current settings. **Documentation of this section is a work in progress.**
+Overview of Miami's current settings.
 
 - [View Config: Links Menu](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/View-Config:-Links-Menu)
 - [View Configuration Settings](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/View-Configuration-Settings)
