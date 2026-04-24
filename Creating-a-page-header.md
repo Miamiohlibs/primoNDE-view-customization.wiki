@@ -1,12 +1,16 @@
-You can create custom headers and footers for Primo by adding a **header.html** and **footer.html** file to the **assets > header-footer** folder.
+## Where to create header/footer files
+
+You create custom headers and footers for Primo by adding a **header.html** and **footer.html** file to the **assets > header-footer** folder.
 
 While our footer.html file has lots of local customizations, we've kept our header simple — just a our library logo linking to our library homepage. The code is highlighted below. Here are a few notes...
 
-**Image location**: In Primo, [some images require specific names and locations](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Custom-Images:-Locations-and-Tips) because they are built into the Primo NDE templates. The header and footer images, however, are all from our own code so the image name and location can be customized to our needs. For simplicity, I've kept the header image with our other view images in the **assets > images** folder.
+## Image location
 
-**Localized CSS**: In the code below, you'll note that I've added styles local to each element. This allows this file to act as a component with all the needed code localized to this one file. Otherwise, I'd also need to edit the custom.css file to make any changes to the header.
+In Primo, [some images require specific names and locations](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Custom-Images:-Locations-and-Tips) because they are built into the Primo NDE templates. The header and footer images, however, are all from our own code so the image name and location can be customized to our needs. For simplicity, I've kept the header image with our other view images in the **assets > images** folder.
 
-**Localizing this code to your view**: Finally, the image URL in the code below needs to be localized to your custom view — "custom/**YOUR_VIEW**/assets/images/library-header-logo.png"
+## Localize your header code to your view
+
+Finally, the image URL in the code below needs to be localized to your custom view — "custom/**YOUR_VIEW**/assets/images/library-header-logo.png"
 
 ```
 <header>
@@ -19,4 +23,11 @@ While our footer.html file has lots of local customizations, we've kept our head
 
 ```
 
-[ExLibris Documention on adding custom headers](https://developers.exlibrisgroup.com/blog/how-to-use-the-primo-ve-nde-customization-package-to-add-headers-and-footers/)
+## Custom CSS
+
+A traditional CSS approach is to have all CSS in a centralized CSS file. In the code above, you'll note that I've added styles local to each element. This allows this file to act as a component with all the needed code localized to this one file. Otherwise, I'd also need to edit the custom.css file to make any changes to the header.
+
+
+## Documentation
+
+- [ExLibris Documention on adding custom headers](https://developers.exlibrisgroup.com/blog/how-to-use-the-primo-ve-nde-customization-package-to-add-headers-and-footers/)
