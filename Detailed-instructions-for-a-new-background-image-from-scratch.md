@@ -1,5 +1,5 @@
 - On the Manage Customization Package tab of **Discovery > View Configuration**, you can download a copy of your current Primo customization folder.
-- Inside this folder, the homepage image needs to be placed in the **assets > homepage** folder and must be named *homepage_background.svg* to work properly.
+- Inside this folder, the homepage image needs to be placed in the **assets > homepage** folder and must be named *****homepage_background.svg***** to work properly.
 
 ## Creating the background image
 
