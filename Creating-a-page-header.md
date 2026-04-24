@@ -1,5 +1,7 @@
 ![page header for Miami University located above the links bar in Primo NDE](https://github.com/user-attachments/assets/bc3bda21-0073-420e-88e7-9ce1ca708a6a)
 
+Primo NDE now allows for the creation of a custom header above the links bar.
+
 ## Where to create header/footer files
 
 You create custom headers and footers for Primo by adding a **header.html** and **footer.html** file to the **assets > header-footer** folder.
