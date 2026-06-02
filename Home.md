@@ -19,8 +19,7 @@ Welcome to the primoNDE-view-customization wiki!
 
 ## Helpful Documentation
 
+- [Coding Basics for Primo](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Coding-Basics-for-Primo-NDE)
 - [ExLibris customization best practices](https://knowledge.exlibrisgroup.com/Primo/Product_Documentation/020Primo_VE/Primo_VE_(English)/Go_NDE/Customization_Best_Practices)
-
 - [Adding LibChat to Primo](https://developers.exlibrisgroup.com/blog/embedding-springshare-libchat-widget-into-the-primo-nu/)
-
 - [NDE implementation cheatsheet](https://flvc.libguides.com/nde_mixpanel_implementation/NDEsteps)
