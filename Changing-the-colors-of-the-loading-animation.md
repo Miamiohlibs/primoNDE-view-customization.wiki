@@ -8,7 +8,7 @@ However, I've finally found a Lottie editing tool that allows changing of colors
 
 In the editing The colors can be edited in hexcodes with the layer color tool at the bottom right of the screen. I then e
 
-<img width="1960" height="1261" alt="screenshot of Lottie Labs editor" src="https://github.com/user-attachments/assets/e3f3d66a-7018-4225-8953-f7fa80674644" />
+<img style="width:100%; height:auto;" alt="screenshot of Lottie Labs editor" src="https://github.com/user-attachments/assets/e3f3d66a-7018-4225-8953-f7fa80674644" />
 
 I tried it today to see if it's something usabled. Using your college's base color (from the college homepage) I've edited the Lottie file and it's attached.
 
