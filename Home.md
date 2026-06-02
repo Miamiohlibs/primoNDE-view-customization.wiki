@@ -11,6 +11,7 @@ Welcome to the primoNDE-view-customization wiki!
 - [Creating a page header](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Creating-a-page-header)
 - [Custom Images Locations and Tips](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Custom-Images:-Locations-and-Tips)
 - [Step-by-step guide to install custom background image](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Detailed-instructions-for-a-new-background-image-from-scratch)
+- [How to edit the loading animation](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Changing-the-colors-of-the-loading-animation)
 
 ## Additional Primo customizations
 - [Embedding LibChat into Primo NDE](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Embedding-LibChat-into-Primo-NDE)
