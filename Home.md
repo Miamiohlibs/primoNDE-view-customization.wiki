@@ -8,6 +8,7 @@ Welcome to the primoNDE-view-customization wiki!
 
 ## View Design
 
+- [https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Quick-tour-of-View-Customization-Package](Overview of the View Customization Package)
 - [Creating a page header](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Creating-a-page-header)
 - [Custom Images Locations and Tips](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Custom-Images:-Locations-and-Tips)
 - [Step-by-step guide to install custom background image](https://github.com/Miamiohlibs/primoNDE-view-customization/wiki/Detailed-instructions-for-a-new-background-image-from-scratch)
