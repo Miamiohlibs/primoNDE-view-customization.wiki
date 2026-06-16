@@ -4,7 +4,7 @@ The animated file format is unusual — a Lottie JSON file. Lottie files are pat
 
 ## How to change the colors
 
-**Visual editor**: The easiest method is to use an online Lottie editing tool. I've had success with [Lottie Lab](https://www.lottielab.com/). Here is a [copy of the animation already loaded into LottieLab](https://www.lottielab.com/editor?project=3b2c81db-b130-488c-b667-0ba1c41c036d). Use the color palate at right to change the colors used in the animation. When complete, click the Export button to get your Lottie file.
+**Visual editor**: The easiest method is to use an online Lottie editing tool. I've had success with [Lottie Lab](https://www.lottielab.com/). Here is a [copy of the animation already loaded into LottieLab](https://www.lottielab.com/editor?project=3b2c81db-b130-488c-b667-0ba1c41c036d). Use the color palate at right to change the colors used in the animation. When complete, click the Export button to get your Lottie file. (screenshot below)
 
 Color-wise, start with your college's darkest primary color (most colleges use two or more shades of the primary color). Then use lighter shades of that base color from there. You can frequently find your official colors by searching your college website for colors or marketing (in Google you can search like this — site:miamioh.edu colors)
 
