@@ -14,7 +14,7 @@ Color-wise, start with your college's darkest primary color (most colleges use t
 
 ### Where to install the image 
 
-In your customization package, the resultant animation — which needs to be named **LoadingAnimationJson.json** — will need to be installed in this path — start in the **assets** folder > **images** folder > **loadingAnimations** folder > **LoadingAnimationJson.json** file. The last folder — loadingAnimation — will need to be created for the file.
+In your customization package, the resultant animation — which needs to be named **LoadingAnimationJson.json** — will need to be installed in this path — start in the **assets** folder > **images** folder > **loadingAnimations** folder > **LoadingAnimationJson.json** file. The last folder — loadingAnimations — will need to be created for the file.
 
 
 
